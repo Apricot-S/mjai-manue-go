@@ -20,12 +20,12 @@ repos:
         files: '^(pyproject\.toml|uv\.lock)$'
         pass_filenames: false
 
-#       - id: ruff-format
-#         name: Ruff format
-#         entry: uv run --no-sync ruff format --check .
-#         language: system
-#         files: &python_files '\.pyi?$|^(pyproject\.toml|uv\.lock)$'
-#         pass_filenames: false
+      - id: ruff-format
+        name: Ruff format
+        entry: uv run --no-sync ruff format --check .
+        language: system
+        files: &python_files '\.pyi?$|^(pyproject\.toml|uv\.lock)$'
+        pass_filenames: false
 
 #       - id: ruff-check
 #         name: Ruff lint
