@@ -4,4 +4,4 @@ set -euo pipefail
 
 sudo chown vscode:vscode .venv
 uv sync
-# uv run prek install --prepare-hooks
+uv run prek install --prepare-hooks
