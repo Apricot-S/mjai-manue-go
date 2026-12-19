@@ -27,12 +27,12 @@ repos:
         files: &python_files '\.pyi?$|^(pyproject\.toml|uv\.lock)$'
         pass_filenames: false
 
-#       - id: ruff-check
-#         name: Ruff lint
-#         entry: uv run --no-sync ruff check .
-#         language: system
-#         files: *python_files
-#         pass_filenames: false
+      - id: ruff-check
+        name: Ruff lint
+        entry: uv run --no-sync ruff check .
+        language: system
+        files: *python_files
+        pass_filenames: false
 
 #       - id: ty-check
 #         name: ty check
