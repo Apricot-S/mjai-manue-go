@@ -42,9 +42,9 @@ With `test/original_vs_port/gen_log/` as the current directory, run the followin
 NUM_GAMES=<NUMBER_OF_GAMES> docker compose up
 ```
 
-- `NUM_GAMES`  
+- `NUM_GAMES`\
   The number of games to run (default: `1`).
-- `LOG_DIR`  
+- `LOG_DIR`\
   The directory to save logs (default: `test/original_vs_port/log_dir`).
 
 ## compare
@@ -77,18 +77,18 @@ go run ./test/original_vs_port/compare ./test/original_vs_port/log_dir/*.mjson >
 
 Arguments:
 
-- `<LOG_GLOB_PATTERNS>`  
+- `<LOG_GLOB_PATTERNS>`\
   Log file patterns to compare (e.g., `./test/original_vs_port/log_dir/*.mjson`).
 
 Options:
 
-- `--player-name <NAME>`  
+- `--player-name <NAME>`\
   The original player name to compare (default: `Manue014`).
-- `--seed <SEED>`  
+- `--seed <SEED>`\
   The Go port seed (default: `0`). This does not reproduce the original CoffeeScript random sequence.
-- `--limit <NUMBER>`  
+- `--limit <NUMBER>`\
   Maximum number of mismatch details to print (default: `0`). `0` means unlimited.
-- `--show-matches`  
+- `--show-matches`\
   Also print matched decisions.
 
 Exit codes:

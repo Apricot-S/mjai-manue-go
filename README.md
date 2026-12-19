@@ -16,10 +16,6 @@ The Mjai protocol is supported by several Japanese Mahjong AI clients and simula
 
 mjai-manue is a client by the author of Mjai. It has also been used as a baseline opponent in Mahjong AI research.[^akochan-paper]
 
-[^mjai-release]: Hiroshi Ichikawa, [" [mahjong] 麻雀AIと麻雀AI対戦サーバを公開 - monthly gimite"](https://gimite.hatenablog.com/entry/20120430/1335798590), 2012.
-[^mjai-usage]: Examples include clients such as [Akochan](https://github.com/critter-mj/akochan) and [Mortal](https://github.com/Equim-chan/Mortal), and simulators such as [Mjx](https://github.com/mjx-project/mjx) and [RiichiEnv](https://github.com/smly/RiichiEnv).
-[^akochan-paper]: Moyuru Kurita and Kunihito Hoki, ["Method for Constructing Artificial Intelligence Player with Abstraction to Markov Decision Processes in Multiplayer Game of Mahjong"](https://arxiv.org/abs/1904.07491), 2019.
-
 ### Name
 
 `mjai-manue` is pronounced "MJAI Manue" (エムジェイエーアイ・マヌエ).
@@ -153,3 +149,9 @@ This project also contains configuration files copied from the original project:
 - `configs/light_game_stats.json`
 
 These files are copyright Hiroshi Ichikawa and distributed under the New BSD License.
+
+[^mjai-release]: Hiroshi Ichikawa, [" [mahjong] 麻雀AIと麻雀AI対戦サーバを公開 - monthly gimite"](https://gimite.hatenablog.com/entry/20120430/1335798590), 2012.
+
+[^mjai-usage]: Examples include clients such as [Akochan](https://github.com/critter-mj/akochan) and [Mortal](https://github.com/Equim-chan/Mortal), and simulators such as [Mjx](https://github.com/mjx-project/mjx) and [RiichiEnv](https://github.com/smly/RiichiEnv).
+
+[^akochan-paper]: Moyuru Kurita and Kunihito Hoki, ["Method for Constructing Artificial Intelligence Player with Abstraction to Markov Decision Processes in Multiplayer Game of Mahjong"](https://arxiv.org/abs/1904.07491), 2019.
