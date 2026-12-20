@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
+
 # Remove deprecated `s.has_rdoc`
 sed -i 's/s\.has_rdoc = true//' mjai.gemspec
 

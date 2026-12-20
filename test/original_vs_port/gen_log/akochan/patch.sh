@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
+
 # Insert `#include <cstdint>`.
 # `json11.cpp` depends on `<cstdint>` but does not include it,
 # which causes build errors with newer versions of GCC.
