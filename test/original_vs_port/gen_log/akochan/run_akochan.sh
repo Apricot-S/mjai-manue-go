@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
+
 HOST=${HOST:-server}
 PORT=${PORT:-11600}
 ROOM=${ROOM:-default}

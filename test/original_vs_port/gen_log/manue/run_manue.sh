@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
+
 HOST=${HOST:-server}
 PORT=${PORT:-11600}
 ROOM=${ROOM:-default}
@@ -8,7 +10,7 @@ NUM_GAMES=${NUM_GAMES:-1}
 echo "Waiting 5 seconds for mjai server to start..."
 sleep 5
 
-cd /app/mjai-manue/coffee || exit 1
+cd /app/mjai-manue/coffee
 
 for i in $(seq 1 "$NUM_GAMES"); do
     echo "$i/$NUM_GAMES games"
