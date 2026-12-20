@@ -1,18 +1,3 @@
-[dependency-groups]
-dev = [
-    { include-group = "lint" },
-    { include-group = "typing" },
-]
-lint = [
-    "ruff>=0.16.6,<0.17",
-]
-typing = [
-    "ty>=0.0.80",
-]
-
-[tool.uv]
-package = false
-
 [tool.ruff]
 line-length = 79
 

@@ -1,7 +1,7 @@
 # mjai-manue-go
 
 [![PkgGoDev](https://pkg.go.dev/badge/github.com/Apricot-S/mjai-manue-go)](https://pkg.go.dev/github.com/Apricot-S/mjai-manue-go)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Apricot-S/mjai-manue-go)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/Apricot-S/mjai-manue-go)
 
 Go port of [mjai-manue](https://github.com/gimite/mjai-manue) — a Mahjong AI for the [Mjai Mahjong AI match server](https://gimite.net/pukiwiki/index.php?Mjai%20%E9%BA%BB%E9%9B%80AI%E5%AF%BE%E6%88%A6%E3%82%B5%E3%83%BC%E3%83%90)
 
@@ -15,10 +15,6 @@ Go port of [mjai-manue](https://github.com/gimite/mjai-manue) — a Mahjong AI f
 The Mjai protocol is supported by several Japanese Mahjong AI clients and simulators.[^mjai-usage]
 
 mjai-manue is a client by the author of Mjai. It has also been used as a baseline opponent in Mahjong AI research.[^akochan-paper]
-
-[^mjai-release]: Hiroshi Ichikawa, [" [mahjong] 麻雀AIと麻雀AI対戦サーバを公開 - monthly gimite"](https://gimite.hatenablog.com/entry/20120430/1335798590), 2012.
-[^mjai-usage]: Examples include clients such as [Akochan](https://github.com/critter-mj/akochan) and [Mortal](https://github.com/Equim-chan/Mortal), and simulators such as [Mjx](https://github.com/mjx-project/mjx) and [RiichiEnv](https://github.com/smly/RiichiEnv).
-[^akochan-paper]: Moyuru Kurita and Kunihito Hoki, ["Method for Constructing Artificial Intelligence Player with Abstraction to Markov Decision Processes in Multiplayer Game of Mahjong"](https://arxiv.org/abs/1904.07491), 2019.
 
 ### Name
 
@@ -153,3 +149,9 @@ This project also contains configuration files copied from the original project:
 - `configs/light_game_stats.json`
 
 These files are copyright Hiroshi Ichikawa and distributed under the New BSD License.
+
+[^mjai-release]: Hiroshi Ichikawa, [" [mahjong] 麻雀AIと麻雀AI対戦サーバを公開 - monthly gimite"](https://gimite.hatenablog.com/entry/20120430/1335798590), 2012.
+
+[^mjai-usage]: Examples include clients such as [Akochan](https://github.com/critter-mj/akochan) and [Mortal](https://github.com/Equim-chan/Mortal), and simulators such as [Mjx](https://github.com/mjx-project/mjx) and [RiichiEnv](https://github.com/smly/RiichiEnv).
+
+[^akochan-paper]: Moyuru Kurita and Kunihito Hoki, ["Method for Constructing Artificial Intelligence Player with Abstraction to Markov Decision Processes in Multiplayer Game of Mahjong"](https://arxiv.org/abs/1904.07491), 2019.
