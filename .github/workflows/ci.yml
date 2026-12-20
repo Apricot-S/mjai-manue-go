@@ -14,7 +14,7 @@ permissions:
   contents: read
 
 jobs:
-  fmt:
+  prek:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -26,9 +26,10 @@ jobs:
         with:
           go-version-file: go.mod
 
-      - name: Format check
-        run: |
-          test -z "$(gofmt -l .)"
+      - name: Run prek
+        uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
+        with:
+          prek-version: "0.6.x"
 
   lint:
     runs-on: ubuntu-latest
@@ -45,11 +46,8 @@ jobs:
       - name: Fix diff
         run: go fix -diff ./...
 
-      - name: Vet
-        run: go vet ./...
-
   build:
-    needs: [fmt, lint]
+    needs: [prek, lint]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
