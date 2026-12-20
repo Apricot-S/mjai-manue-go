@@ -3,9 +3,6 @@
 	"build": {
 		"dockerfile": "Dockerfile"
 	},
-	"containerEnv": {
-		"UV_LINK_MODE": "copy"
-	},
 
 	"postCreateCommand": "bash .devcontainer/post-create.sh",
 
