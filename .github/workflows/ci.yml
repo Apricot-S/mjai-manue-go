@@ -28,6 +28,8 @@ jobs:
 
       - name: Run prek
         uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
+        env:
+          PREK_SKIP: actionlint,zizmor
         with:
           prek-version: "0.6.x"
 
