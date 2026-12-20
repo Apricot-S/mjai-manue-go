@@ -17,35 +17,29 @@ repos:
       - id: check-yaml
       - id: check-case-conflict
 
-  - repo: local
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: 580f4ecf88124e8226fb96231fe92f115d14b339  # frozen: v0.17.8
     hooks:
-      - id: uv-lock
-        name: uv lock --check
-        entry: uv lock --check
-        language: system
-        files: '^(pyproject\.toml|uv\.lock)$'
-        pass_filenames: false
-
       - id: ruff-format
-        name: Ruff format
-        entry: uv run --no-sync ruff format --check .
-        language: system
-        files: &python_files '\.pyi?$|^(pyproject\.toml|uv\.lock)$'
+        args: [--check, .]
+        files: &python_files '\.pyi?$|^pyproject\.toml$'
+        types_or: [file]
         pass_filenames: false
 
       - id: ruff-check
-        name: Ruff lint
-        entry: uv run --no-sync ruff check .
-        language: system
+        args: [.]
         files: *python_files
+        types_or: [file]
         pass_filenames: false
 
-      - id: ty-check
-        name: ty check
-        entry: uv run --no-sync ty check
-        language: system
+  - repo: https://github.com/astral-sh/ty-pre-commit
+    rev: f9a43c7988c5e69c3889462b567eafc3524a8f23  # frozen: v1.5.0
+    hooks:
+      - id: ty
+        args: [--no-project]
         files: *python_files
-        pass_filenames: false
+        types_or: [file]
+        always_run: false
 
   - repo: https://github.com/abravalheri/validate-pyproject
     rev: 82d21874c3242e4dc27bb47641c996902ef64eef  # frozen: v0.27
