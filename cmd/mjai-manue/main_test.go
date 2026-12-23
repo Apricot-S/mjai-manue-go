@@ -15,7 +15,7 @@ func TestRun_HelloWritesJoin(t *testing.T) {
 		t.Fatalf("run() = %d, want %d; stderr = %q", got, exitOK, errOut.String())
 	}
 
-	want := `{"type":"join","name":"Manue030","room":"default"}` + "\n"
+	want := `{"type":"join","name":"Manue032","room":"default"}` + "\n"
 	if out.String() != want {
 		t.Errorf("stdout = %q, want %q", out.String(), want)
 	}
