@@ -20,7 +20,7 @@ mjai-manue [--name <PLAYER_NAME>] [--id <ID>] [--seed <INT>]
 mjai-manue [--name <PLAYER_NAME>] [--id <ID>] [--seed <INT>] mjsonp://example.com:11600/default
 ```
 
-The default player name is `"Manue030"`.
+The default player name is `"Manue032"`.
 
 ## Random seed
 

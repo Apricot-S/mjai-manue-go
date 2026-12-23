@@ -16,7 +16,11 @@ import (
 const maxNumActionsOnOtherDiscard = 1 + 1 + 1 + 5 + 1
 
 func (s *State) legalActionsOnOtherDiscard(playerSeat seat.Seat, p *player.VisiblePlayer) ([]action.Action, error) {
-	if s.pendingRobbedKanTile != nil && s.pendingKanActor != nil && *s.pendingKanActor != playerSeat {
+	// During a kan, the actor's previous discard is no longer available.
+	if s.pendingKanActor != nil {
+		if s.pendingRobbedKanTile == nil || *s.pendingKanActor == playerSeat {
+			return nil, nil
+		}
 		return s.legalActionsOnRobbingKan(playerSeat, p, *s.pendingKanActor, *s.pendingRobbedKanTile)
 	}
 

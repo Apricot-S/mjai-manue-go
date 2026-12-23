@@ -6,7 +6,7 @@ This directory contains the command line applications for mjai-compatible agents
 
 | Application      | Description                                      | Default Name |
 | ---------------- | ------------------------------------------------ | ------------ |
-| `mjai-manue`     | AI-powered agent                                 | "Manue030"   |
+| `mjai-manue`     | AI-powered agent                                 | "Manue032"   |
 | `mjai-tsumogiri` | Simple agent that always discards the drawn tile | "tsumogiri"  |
 
 ## Installation

@@ -1,0 +1,9 @@
+{"type":"dahai","actor":1,"pai":"W","tsumogiri":false}
+{"type":"dahai","actor":1,"pai":"9m","tsumogiri":false}
+{"type":"none","actor":1}
+{"type":"dahai","actor":1,"pai":"9p","tsumogiri":false}
+{"type":"none","actor":1}
+{"type":"dahai","actor":1,"pai":"9m","tsumogiri":false}
+{"type":"dahai","actor":1,"pai":"C","tsumogiri":true}
+{"type":"pon","actor":1,"target":3,"pai":"P","consumed":["P","P"]}
+{"type":"dahai","actor":1,"pai":"2s","tsumogiri":false}

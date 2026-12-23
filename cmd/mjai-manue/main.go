@@ -14,7 +14,7 @@ import (
 )
 
 const (
-	defaultName = "Manue030"
+	defaultName = "Manue032"
 	defaultSeed = uint64(0)
 
 	exitOK           = 0
