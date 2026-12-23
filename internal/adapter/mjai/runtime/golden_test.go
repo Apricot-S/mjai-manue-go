@@ -88,6 +88,13 @@ func TestGoldenStdout(t *testing.T) {
 			policy: jsonLinesPolicy{},
 		},
 		{
+			name:   "manue_stdio_ankan_no_ron",
+			player: "Manue",
+			input:  "testdata/manue/ankan_no_ron.input.mjson",
+			golden: "testdata/manue/ankan_no_ron.stdio.golden",
+			policy: jsonLinesPolicy{},
+		},
+		{
 			name:   "manue_stdio_temporary_furiten_continues_after_pon_skip",
 			player: "Manue",
 			input:  "testdata/manue/temporary_furiten_continues_after_pon_skip.input.mjson",
