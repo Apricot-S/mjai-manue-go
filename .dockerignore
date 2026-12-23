@@ -1,19 +1,32 @@
 .git/
+.gitattributes
 .gitignore
 
 .devcontainer/
 .github/
 
 .dockerignore
+.markdownlint.yaml
+.pre-commit-config.yaml
 
 LICENSE
-README.md
+**/README.md
 THIRD-PARTY-NOTICES.md
 
 docs/
 test/
+tools/
+cmd/mjai-tsumogiri/
+**/*_test.go
+**/testdata/
 
+scripts/
+!scripts/self-match/manue/run_manue.sh
+
+.python-version
 .ruff_cache/
 .venv/
+pyproject.toml
+**/__pycache__/
 
 exp/
